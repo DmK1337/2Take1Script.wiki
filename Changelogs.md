@@ -1,5 +1,42 @@
 **_Some bug fix updates might be excluded from this list._**
 
+# Update 2.6.3
+### General Script Changes
+- updated delay/speed value features to slider
+- updated script layout
+- improved features using desync kicks
+- bunch of bug fixes and code cleanup
+
+### Feature Changes
+- removed change phone style, player blacklist, custom script event presets, create money pickups, prevent spectate death and modify ped money
+- improved give collectibles, tp to player, auto tp to waypoint, player bar color priority and set custom tires
+- reworked bodyguards, chat commands and anti chat spam
+- added job join notification (Trolling)
+- added drift tire toggle (Vehicle Options)
+- added lock current outfit (Player Options > Outfitter)
+- added destroy interior state (Griefing)
+- added auto force script host <upon joining / always> (Lobby > Miscellaneous)
+- added rp drop (Friendly)
+- added give vehicle godmode v2 (Online Players > Vehicle Options)
+- added vehicle kick v2 (Online Players > Vehicle Options)
+- added script freeze v3 (Trolling)
+- added auto collect pickups (World > Object Manager)
+- added trick & treat loop (Online Players > Friendly)
+- added transform into animal (Online Players > Trolling)
+- added console commands
+  - anticrashcam
+  - repair
+  - upgrade
+  - modelchange
+  - copy
+  - tp
+  - iplookup
+  - smartkick
+  - crash
+  - kicklobby
+  - crashlobby
+- added option to replace commands from other scripts if they have the same name
+
 # Update 2.6.2
 ### General Changes:
 - updated script to the new game patch
